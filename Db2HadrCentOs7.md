@@ -302,17 +302,29 @@ DBI1099I  The DB2 High Availability (HA) scripts for the IBM Tivoli
 [db2inst1@beta ~]$ db2haicu
 Welcome to the DB2 High Availability Instance Configuration Utility (db2haicu).
 
-You can find detailed diagnostic information in the DB2 server diagnostic log file called db2diag.log. Also, you can use the utility called db2pd to query the status of the cluster domains you create.
+You can find detailed diagnostic information in the DB2 server diagnostic log file called db2diag.log. 
+Also, you can use the utility called db2pd to query the status of the cluster domains you create.
 
-For more information about configuring your clustered environment using db2haicu, see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' in the DB2 Information Center.
+For more information about configuring your clustered environment using db2haicu, 
+see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' 
+in the DB2 Information Center.
 
-db2haicu determined the current DB2 database manager instance is 'db2inst1'. The cluster configuration that follows will apply to this instance.
+db2haicu determined the current DB2 database manager instance is 'db2inst1'. 
+The cluster configuration that follows will apply to this instance.
 
-db2haicu is collecting information on your current setup. This step may take some time as db2haicu will need to activate all databases for the instance to discover all paths ...
-When you use db2haicu to configure your clustered environment, you create cluster domains. For more information, see the topic 'Creating a cluster domain with db2haicu' in the DB2 Information Center. db2haicu is searching the current machine for an existing active cluster domain ...
-db2haicu did not find a cluster domain on this machine. db2haicu will now query the system for information about cluster nodes to create a new cluster domain ...
+db2haicu is collecting information on your current setup. 
+This step may take some time as db2haicu will need to activate 
+all databases for the instance to discover all paths ...
+When you use db2haicu to configure your clustered environment, 
+you create cluster domains. For more information, see the topic 
+'Creating a cluster domain with db2haicu' in the DB2 Information Center. 
+db2haicu is searching the current machine for an existing active cluster domain ...
+db2haicu did not find a cluster domain on this machine. 
+db2haicu will now query the system for information about cluster nodes to create a new cluster domain ...
 
-db2haicu did not find a cluster domain on this machine. To continue configuring your clustered environment for high availability, you must create a cluster domain; otherwise, db2haicu will exit.
+db2haicu did not find a cluster domain on this machine. 
+To continue configuring your clustered environment for high availability, 
+you must create a cluster domain; otherwise, db2haicu will exit.
 
 Create a domain and continue? [1]
 1. Yes
@@ -327,7 +339,8 @@ Enter the host name of a machine to add to the domain:
 alpha
 Enter the host name of a machine to add to the domain:
 beta
-db2haicu can now create a new domain containing the 2 machines that you specified. If you choose not to create a domain now, db2haicu will exit.
+db2haicu can now create a new domain containing the 2 machines that you specified. 
+If you choose not to create a domain now, db2haicu will exit.
 
 Create the domain now? [1]
 1. Yes
@@ -335,13 +348,18 @@ Create the domain now? [1]
 1
 Creating domain 'db2dom0' in the cluster ...
 Creating domain 'db2dom0' in the cluster was successful.
-You can now configure a quorum device for the domain. For more information, see the topic "Quorum devices" in the DB2 Information Center. If you do not configure a quorum device for the domain, then a human operator will have to manually intervene if subsets of machines in the cluster lose connectivity.
+You can now configure a quorum device for the domain. For more information, 
+see the topic "Quorum devices" in the DB2 Information Center. 
+If you do not configure a quorum device for the domain, then a human operator 
+will have to manually intervene if subsets of machines in the cluster lose connectivity.
 
 Configure a quorum device for the domain called 'db2dom0'? [1]
 1. Yes
 2. No
 2
-The cluster manager found the following total number of network interface cards on the machines in the cluster domain: '2'.  You can add a network to your cluster domain using the db2haicu utility.
+The cluster manager found the following total number of network interface 
+cards on the machines in the cluster domain: '2'.  
+You can add a network to your cluster domain using the db2haicu utility.
 
 Create networks for these network interface cards? [1]
 1. Yes
@@ -353,27 +371,37 @@ Enter the name of the network for the network interface card: 'eth0' on cluster 
 3. Skip this step.
 Enter selection:
 1
-Are you sure you want to add the network interface card 'eth0' on cluster node 'beta.ccru.ibm.com' to the network 'db2_public_network_0'? [1]
+Are you sure you want to add the network interface card 'eth0' 
+on cluster node 'beta.ccru.ibm.com' to the network 'db2_public_network_0'? [1]
 1. Yes
 2. No
 1
-Adding network interface card 'eth0' on cluster node 'beta.ccru.ibm.com' to the network 'db2_public_network_0' ...
-Adding network interface card 'eth0' on cluster node 'beta.ccru.ibm.com' to the network 'db2_public_network_0' was successful.
-Enter the name of the network for the network interface card: 'eth0' on cluster node: 'alpha.ccru.ibm.com'
+Adding network interface card 'eth0' on cluster node 'beta.ccru.ibm.com' 
+to the network 'db2_public_network_0' ...
+Adding network interface card 'eth0' on cluster node 'beta.ccru.ibm.com' 
+to the network 'db2_public_network_0' was successful.
+Enter the name of the network for the network interface card: 
+'eth0' on cluster node: 'alpha.ccru.ibm.com'
 1. db2_public_network_0
 2. Create a new public network for this network interface card.
 3. Create a new private network for this network interface card.
 4. Skip this step.
 Enter selection:
 1
-Are you sure you want to add the network interface card 'eth0' on cluster node 'alpha.ccru.ibm.com' to the network 'db2_public_network_0'? [1]
+Are you sure you want to add the network interface card 'eth0' 
+on cluster node 'alpha.ccru.ibm.com' to the network 'db2_public_network_0'? [1]
 1. Yes
 2. No
 1
-Adding network interface card 'eth0' on cluster node 'alpha.ccru.ibm.com' to the network 'db2_public_network_0' ...
-Adding network interface card 'eth0' on cluster node 'alpha.ccru.ibm.com' to the network 'db2_public_network_0' was successful.
+Adding network interface card 'eth0' on cluster node 'alpha.ccru.ibm.com' 
+to the network 'db2_public_network_0' ...
+Adding network interface card 'eth0' on cluster node 'alpha.ccru.ibm.com' 
+to the network 'db2_public_network_0' was successful.
 Retrieving high availability configuration parameter for instance 'db2inst1' ...
-The cluster manager name configuration parameter (high availability configuration parameter) is not set. For more information, see the topic "cluster_mgr - Cluster manager name configuration parameter" in the DB2 Information Center. Do you want to set the high availability configuration parameter?
+The cluster manager name configuration parameter (high availability configuration parameter) 
+is not set. For more information, see the topic "cluster_mgr - Cluster manager name 
+configuration parameter" in the DB2 Information Center. 
+Do you want to set the high availability configuration parameter?
 The following are valid settings for the high availability configuration parameter:
   1.TSA
   2.Vendor
@@ -387,7 +415,11 @@ Do you want to validate and automate HADR failover for the HADR database 'HATEST
 2. No
 1
 Adding HADR database 'HATEST' to the domain ...
-HADR database 'HATEST' has been determined to be valid for high availability. However, the database cannot be added to the cluster from this node because db2haicu detected this node is the standby for HADR database 'HATEST'. Run db2haicu on the primary for HADR database 'HATEST' to configure the database for automated failover.
+HADR database 'HATEST' has been determined to be valid for high availability. 
+However, the database cannot be added to the cluster from this node because 
+db2haicu detected this node is the standby for HADR database 'HATEST'. 
+Run db2haicu on the primary for HADR database 'HATEST' to configure 
+the database for automated failover.
 All cluster configurations have been completed successfully. db2haicu exiting ...
 [db2inst1@beta ~]$ 
 ```
@@ -399,18 +431,31 @@ All cluster configurations have been completed successfully. db2haicu exiting ..
 [db2inst1@alpha ~]$ db2haicu
 Welcome to the DB2 High Availability Instance Configuration Utility (db2haicu).
 
-You can find detailed diagnostic information in the DB2 server diagnostic log file called db2diag.log. Also, you can use the utility called db2pd to query the status of the cluster domains you create.
+You can find detailed diagnostic information in the DB2 server diagnostic 
+log file called db2diag.log. Also, you can use the utility called db2pd to query 
+the status of the cluster domains you create.
 
-For more information about configuring your clustered environment using db2haicu, see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' in the DB2 Information Center.
+For more information about configuring your clustered environment using db2haicu, 
+see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' 
+in the DB2 Information Center.
 
-db2haicu determined the current DB2 database manager instance is 'db2inst1'. The cluster configuration that follows will apply to this instance.
+db2haicu determined the current DB2 database manager instance is 'db2inst1'. 
+The cluster configuration that follows will apply to this instance.
 
-db2haicu is collecting information on your current setup. This step may take some time as db2haicu will need to activate all databases for the instance to discover all paths ...
-When you use db2haicu to configure your clustered environment, you create cluster domains. For more information, see the topic 'Creating a cluster domain with db2haicu' in the DB2 Information Center. db2haicu is searching the current machine for an existing active cluster domain ...
-db2haicu found a cluster domain called 'db2dom0' on this machine. The cluster configuration that follows will apply to this domain.
+db2haicu is collecting information on your current setup. This step may take some time 
+as db2haicu will need to activate all databases for the instance to discover all paths ...
+When you use db2haicu to configure your clustered environment, you create cluster domains. 
+For more information, see the topic 'Creating a cluster domain with db2haicu' in the 
+DB2 Information Center. 
+db2haicu is searching the current machine for an existing active cluster domain ...
+db2haicu found a cluster domain called 'db2dom0' on this machine. 
+The cluster configuration that follows will apply to this domain.
 
 Retrieving high availability configuration parameter for instance 'db2inst1' ...
-The cluster manager name configuration parameter (high availability configuration parameter) is not set. For more information, see the topic "cluster_mgr - Cluster manager name configuration parameter" in the DB2 Information Center. Do you want to set the high availability configuration parameter?
+The cluster manager name configuration parameter (high availability configuration parameter) 
+is not set. For more information, see the topic "cluster_mgr - Cluster manager name 
+configuration parameter" in the DB2 Information Center. 
+Do you want to set the high availability configuration parameter?
 The following are valid settings for the high availability configuration parameter:
   1.TSA
   2.Vendor
@@ -444,15 +489,26 @@ All cluster configurations have been completed successfully. db2haicu exiting ..
 [db2inst1@alpha DIAG0000]$ db2haicu
 Welcome to the DB2 High Availability Instance Configuration Utility (db2haicu).
 
-You can find detailed diagnostic information in the DB2 server diagnostic log file called db2diag.log. Also, you can use the utility called db2pd to query the status of the cluster domains you create.
+You can find detailed diagnostic information in the DB2 server diagnostic log file 
+called db2diag.log. Also, you can use the utility called db2pd to query the status 
+of the cluster domains you create.
 
-For more information about configuring your clustered environment using db2haicu, see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' in the DB2 Information Center.
+For more information about configuring your clustered environment using db2haicu, 
+see the topic called 'DB2 High Availability Instance Configuration Utility (db2haicu)' 
+in the DB2 Information Center.
 
-db2haicu determined the current DB2 database manager instance is 'db2inst1'. The cluster configuration that follows will apply to this instance.
+db2haicu determined the current DB2 database manager instance is 'db2inst1'. 
+The cluster configuration that follows will apply to this instance.
 
-db2haicu is collecting information on your current setup. This step may take some time as db2haicu will need to activate all databases for the instance to discover all paths ...
-When you use db2haicu to configure your clustered environment, you create cluster domains. For more information, see the topic 'Creating a cluster domain with db2haicu' in the DB2 Information Center. db2haicu is searching the current machine for an existing active cluster domain ...
-db2haicu found a cluster domain called 'db2dom0' on this machine. The cluster configuration that follows will apply to this domain.
+db2haicu is collecting information on your current setup. 
+This step may take some time as db2haicu will need to activate all databases 
+for the instance to discover all paths ...
+When you use db2haicu to configure your clustered environment, you create cluster domains. 
+For more information, see the topic 'Creating a cluster domain with db2haicu' 
+in the DB2 Information Center. 
+db2haicu is searching the current machine for an existing active cluster domain ...
+db2haicu found a cluster domain called 'db2dom0' on this machine. 
+The cluster configuration that follows will apply to this domain.
 
 Select an administrative task by number from the list below:
   1. Add or remove cluster nodes.
