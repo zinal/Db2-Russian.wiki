@@ -9,37 +9,30 @@ Unix и Windows. Темой статьи является обзор основ�
 архитектуры IBM Db2.
 
 
-
 # Предварительные замечания
 
-Основная часть материала статей является вольной интерпретацией официальной документации Db2.
+Основная часть материала статей является вольной интерпретацией
+[официальной документации IBM Db2](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.welcome.doc/doc/welcome.html).
 Представленная информация была реструктурирована и переформулирована для сжатого и в то же время
 максимально понятного изложения. Ссылки на использованные источники во всех случаях представлены
 в тексте статей и в разделе «Ресурсы».
 
 В рамках серии статей планируется обзорно осветить следующие вопросы:
-1. [основные понятия и архитектура IBM Db2](https://www.ibm.com/developerworks/ru/library/db2-luw-russian-01/):
+1. [основные понятия и архитектура IBM Db2](/zinal/Db2-Russian/wiki/Db2OverviewP01):
    статья, которую вы сейчас читаете;
-1. [обзор средств для разработки приложений](https://www.ibm.com/developerworks/ru/library/db2-luw-russian-02/);
-1. [стандартные процедуры администрирования](https://www.ibm.com/developerworks/ru/library/db2-luw-russian-03/):
+1. [обзор средств для разработки приложений](/zinal/Db2-Russian/wiki/Db2OverviewP02);
+1. [стандартные процедуры администрирования](/zinal/Db2-Russian/wiki/Db2OverviewP03):
    установка, настройка, диагностика, резервное копирование и восстановление;
 1. расширенные процедуры администрирования: перенос информации между системами, оптимизация производительности,
    управление приоритетами выполнения;
-1. [функции разграничения и контроля доступа](https://www.ibm.com/developerworks/ru/library/db2-luw-russian-05/);
-1. [технологии построения аналитических хранилищ данных](https://www.ibm.com/developerworks/ru/library/db2-luw-russian-06/):
+1. [функции разграничения и контроля доступа](/zinal/Db2-Russian/wiki/Db2OverviewP05);
+1. [технологии построения аналитических хранилищ данных](/zinal/Db2-Russian/wiki/Db2OverviewP06):
    применение технологии DB2 BLU для высокоскоростной «In-Memory» аналитики
    и функций DB2 DPF (Database Partitioning Feature) для горизонтального
    масштабирования аналитических конфигураций;
 1. распределенные базы данных (отказоустойчивые конфигурации,
    репликация данных и федеративный доступ к данным);
 1. возможности кластерных конфигурации DB2 pureScale для обеспечения отказоустойчивости и масштабируемости.
-
-Автор будет благодарен за любые сообщения о замечанных неточностях и недостатках
-изложения материала. Вопросы, замечания и предложения по содержанию статей можно
-направлять на электронную почту: <mzinal@ru.ibm.com>.
-
-Отдельная благодарность Марку Баринштейну за уделенное время на вычитку материала статей,
-внимание к деталям и ценные замечания.
 
 
 ## Семейство продуктов IBM Db2
@@ -262,8 +255,8 @@ DB2 выполняется с помощью команды db2set.
 `UPDATE DB CFG`), а также средствами IBM Data Studio.
 
 Детальное описание поддерживаемых
-[переменных среды и реестра профиля DB2](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.config.doc/doc/c0004555.html), а также
-[параметров конфигурации менеджера баз данных и баз данных](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.regvars.doc/doc/c0007340.html)
+[переменных среды и реестра профиля DB2](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.config.doc/doc/c0004555.html), а также
+[параметров конфигурации менеджера баз данных и баз данных](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.regvars.doc/doc/c0007340.html)
 приведено в официальной документации DB2.
 
 
@@ -475,11 +468,11 @@ Db2. Поскольку доступность файлов транзакцио
 уровне экземпляра Db2, базы данных, приложения и агента.
 
 Детальное описание областей памяти Db2 приведено в
-[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.perf.doc/doc/c0005383.html),
+[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.perf.doc/doc/c0005383.html),
 ниже представлено краткое описание назначения различных областей.
 
 Перечень основных областей памяти Db2 приведен на рисунке ниже (изначально взятом из
-[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.perf.doc/doc/c0005387.html).
+[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.perf.doc/doc/c0005387.html).
 
 ![Основные области памяти DB2](https://raw.githubusercontent.com/zinal/Db2-Russian/master/db2-overview/part01/images/db2-memory-areas.gif)
 
@@ -599,7 +592,7 @@ Db2. Поскольку доступность файлов транзакцио
   значение `ANALYTICS`;
 * активирована функция DB2 Connection Concentrator (обычно используется при
   организации доступа к базам данных DB2 for z/OS и DB2 for i, см. описание данной функции в
-[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.qb.dbconn.doc/doc/c0006169.html)).
+[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.dbconn.doc/doc/c0006169.html)).
 
 
 ## Автоматическое управление распределением памяти
@@ -656,15 +649,15 @@ STMM   осуществляет периодическую корректиро�
 Настоящий раздел содержит обзор видов объектов баз данных 
 Db2. Полный перечень видов объектов баз данных Db2   и детальная
 информация по каждому виду объектов приведена в документации:
-* [описание типов данных](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008483.html);
-* [встроенные функции](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.sql.ref.doc/doc/r0011043.html);
-* [системный каталог](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008443.html);
-* [таблицы](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004098.html);
-* [ограничения целостности](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004111.html);
-* [индексы](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0023327.html);
-* [триггеры](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004113.html);
-* [последовательности](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0023175.html);
-* [представления](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004106.html).
+* [описание типов данных](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008483.html);
+* [встроенные функции](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.sql.ref.doc/doc/r0011043.html);
+* [системный каталог](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008443.html);
+* [таблицы](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004098.html);
+* [ограничения целостности](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004111.html);
+* [индексы](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0023327.html);
+* [триггеры](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004113.html);
+* [последовательности](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0023175.html);
+* [представления](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0004106.html).
 
 
 ## Схемы
@@ -1012,7 +1005,7 @@ PL/SQL, SQL PL, Java, C, C++, COBOL.
 
 Детальное описание и состав колонок для перечисленных выше и
 других таблиц системного каталога Db2 приведено в
-[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008443.html).
+[документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.sql.ref.doc/doc/r0008443.html).
 
 
 # Организация параллельной транзакционной обработки
@@ -1118,7 +1111,7 @@ Db2 обеспечивает автоматическое обнаружение
 
 Более подробная информация о реализации механизма управления конкурентным доступом 
 с помощью блокировок приведена в
-[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.perf.doc/doc/c0054923.html).
+[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.perf.doc/doc/c0054923.html).
 
 ### Уровни изоляции
 
@@ -1234,7 +1227,7 @@ Db2 предоставляет следующие уровни защиты дл
 операций.
 
 Более подробная информация об уровнях изоляции Db2 приведена в
-[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.perf.doc/doc/c0004121.html).
+[официальной документации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.perf.doc/doc/c0004121.html).
 
 
 # Заключение
@@ -1244,24 +1237,9 @@ Db2 предоставляет следующие уровни защиты дл
 Кроме того, рассмотрены основные принципы функционирования сервера Db2, поддерживаемые
 виды объектов баз данных и организация параллельной транзакционной обработки Db2.
 
-            <resource resource-category="Learn"> <a
-                href="http://www-01.ibm.com/support/docview.wss?uid=swg27009474"
-                >Документация на СУБД IBM Db2 различных версий</a>, включая материалы,
-                переведённые на русский язык.</resource>
-            <resource resource-category="Learn"> <a
-                href="http://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.kc.doc/welcome.html?lang=ru"
-                >Информационный центр IBM Db2 версии 11.1</a> - актуальная версия документации на IBM Db2 версии 11.1
-				с возможностью поиска.</resource>
-            <resource resource-category="Learn"> <a
-                href="http://www.ibm.com/developerworks/ru/library/dm-1311db2compare/"
-                >Сравнение редакций IBM Db2 версии 10.5</a> -
-	    сопоставление функций и ресурсных ограничений для
-	    различных редакций Db2.</resource>
-            <resource resource-category="Learn"> <a 
-                href="https://www.ibm.com/developerworks/community/wikis/home?lang=en-us#!/wiki/Big Data University/page/FREE eBook - Getting Started with DB2 Express-C">«Начало работы с DB2 Express-C»</a
-                > - Введение в базовые операции IBM Db2, переведённое
-	    на русский язык.</resource>
-            <resource resource-category="Learn"> <a
-                    href="http://www.ibm.com/developerworks/data/">Продукты для управления данными на сайте
-                developerWorks</a> - ресурсы для архитекторов,
-	    разработчиков и инженеров, использующих IBM Db2.</resource>
+Автор будет благодарен за любые сообщения о замечанных неточностях и недостатках
+изложения материала. Вопросы, замечания и предложения по содержанию статей можно
+направлять на электронную почту: <mzinal@ru.ibm.com>.
+
+Отдельная благодарность Марку Баринштейну за уделенное время на вычитку материала статей,
+внимание к деталям и ценные замечания.
