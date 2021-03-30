@@ -121,8 +121,7 @@ Stored Modules). Модули, разработанные на языке SQL PL
 серверах DB2.
 
 Детальное описание языка SQL PL приведено в документации на DB2 в разделе
-«<a href="http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.apdv.sqlpl.doc/doc/c0011916.html"
->SQL Procedural Language (SQL PL)</a>».
+[«SQL Procedural Language (SQL PL)»](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.apdv.sqlpl.doc/doc/c0011916.html).
 
 
 ## Язык программирования PL/SQL
