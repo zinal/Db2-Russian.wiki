@@ -44,6 +44,7 @@ DB2 выполняется с помощью команды db2set.
 `UPDATE DB CFG`), а также средствами IBM Data Studio.
 
 Детальное описание поддерживаемых
-[переменных среды и реестра профиля DB2](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.config.doc/doc/c0004555.html), а также
-[параметров конфигурации менеджера баз данных и баз данных](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.regvars.doc/doc/c0007340.html)
-приведено в официальной документации DB2.
+[переменных среды и реестра профиля DB2](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.regvars.doc/doc/c0007340.html),
+а также
+[параметров конфигурации](http://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.admin.config.doc/doc/c0004555.html)
+приведено в официальной документации Db2.
