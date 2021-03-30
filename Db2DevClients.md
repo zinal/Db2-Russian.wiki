@@ -174,5 +174,8 @@ JDBC, и обеспечивают более высокую производит
 `hostname.example.com` - имя сервера,
 `bludb` - имя базы данных.
 
+Дополнительная информация по формату URL и параметрам драйвера приведена в
+[документации](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.apdv.java.doc/src/tpc/imjcc_tjvjcccn.html).
+
 Различные версии JDBC-драйвера Db2 доступны для загрузки на
 [специальной странице](https://www.ibm.com/support/pages/db2-jdbc-driver-versions-and-downloads).
