@@ -55,7 +55,11 @@ Server. Клиенты IBM Data Server могут также подключат�
 * пакет драйверов «IBM Data Server Driver Package»: включает
   специальный драйвер для Windows с поддержкой среды .NET, в
   дополнение к ODBC и CLI. Ранее, этот драйвер был известен как
-  драйвер «IBM Data Server for ODBC, CLI and .NET»
+  драйвер «IBM Data Server for ODBC, CLI and .NET».
+
+Все виды и все версии клиентов Db2 доступны для загрузки на
+[специальной странице](https://www.ibm.com/support/pages/download-fix-packs-version-ibm-data-server-client-packages)
+сайта IBM Support.
 
 
 ## Настройки подключения к базам данных
